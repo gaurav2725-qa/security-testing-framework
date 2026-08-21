@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="Security Testing Framework" verbose="1">
+
     <test name="Security Headers Tests">
         <classes>
             <class name="com.security.automation.tests.SecurityHeadersTest"/>
         </classes>
     </test>
+
+    <test name="Information Disclosure Tests">
+        <classes>
+            <class name="com.security.automation.tests.InfoDisclosureTest"/>
+        </classes>
+    </test>
+
 </suite>
